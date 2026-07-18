@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "start": "2026-01-01",
+  "end": "2026-01-01",
+  "rows": [
+    {
+      "campaign_id": 1234567890,
+      "campaign": "Example Campaign",
+      "ad_group": "Example Ad Group",
+      "keyword_id": 3456789012,
+      "keyword": "workout planner",
+      "match_type": "EXACT",
+      "keyword_status": "ACTIVE",
+      "bid": "1.25",
+      "impr": 500,
+      "taps": 25,
+      "installs": 5,
+      "new_downloads": 4,
+      "redownloads": 1,
+      "spend": "12.5000",
+      "cpi": "2.50",
+      "ttr": 0.05,
+      "tap_install_rate": 0.2
+    }
+  ]
+}

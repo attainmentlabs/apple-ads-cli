@@ -1,0 +1,27 @@
+{
+  "ok": true,
+  "dry_run": true,
+  "auth": {
+    "auth_source": "profile_env_file",
+    "profile": "demo",
+    "org_id_set": true,
+    "org_id": "******7890"
+  },
+  "would_update": {
+    "campaign_id": 1234567890,
+    "campaign": "Example Campaign",
+    "ad_group_id": 2345678901,
+    "ad_group": "Example Ad Group",
+    "keyword_id": 3456789012,
+    "keyword": "workout planner",
+    "match_type": "EXACT",
+    "keyword_status": "ACTIVE",
+    "current_bid": "1.00",
+    "current_currency": "USD",
+    "new_bid": "1.25",
+    "currency": "USD",
+    "currency_source": "target",
+    "force_currency": false
+  },
+  "apply_with": "--apply"
+}

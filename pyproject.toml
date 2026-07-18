@@ -1,0 +1,56 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "apple-ads-cli"
+version = "0.1.0"
+description = "Apple Search Ads CLI for ASA API reporting, keyword inventory, and dry-run bid management."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+    { name = "Attainment Labs", email = "hello@attainmentlabs.com" },
+]
+keywords = [
+    "apple",
+    "apple-ads",
+    "apple-search-ads",
+    "app-store-ads",
+    "asa",
+    "asa-api",
+    "bid-management",
+    "cli",
+    "keyword-reports",
+    "marketing-automation",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Internet",
+    "Topic :: Office/Business",
+    "Topic :: Utilities",
+]
+dependencies = [
+    "asa-api-client>=0.2.0",
+]
+
+[project.scripts]
+apple-ads = "apple_ads_cli.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["apple_ads_cli"]
+
+[project.urls]
+Homepage = "https://github.com/attainmentlabs/apple-ads-cli"
+Repository = "https://github.com/attainmentlabs/apple-ads-cli"
+Documentation = "https://github.com/attainmentlabs/apple-ads-cli#readme"
+Changelog = "https://github.com/attainmentlabs/apple-ads-cli/blob/main/CHANGELOG.md"
+Issues = "https://github.com/attainmentlabs/apple-ads-cli/issues"
