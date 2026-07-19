@@ -1,7 +1,7 @@
 # Apple Ads CLI by Attainment
 
 [![CI](https://github.com/attainmentlabs/apple-ads-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/attainmentlabs/apple-ads-cli/actions/workflows/ci.yml)
-[![Python](https://img.shields.io/badge/python-3.10%2B-blue)](https://www.python.org/)
+[![Python](https://img.shields.io/badge/python-3.13%2B-blue)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
 Composable Apple Search Ads CLI for the Apple Ads API, built for operators, developers, and AI agents that need safe campaign inventory, keyword reporting, and dry-run bid management.
@@ -58,6 +58,8 @@ git clone https://github.com/attainmentlabs/apple-ads-cli.git
 cd apple-ads-cli
 python3 -m pip install -e .
 ```
+
+Requires Python 3.13 or newer.
 
 Local development:
 

@@ -2,6 +2,8 @@
 
 Apple Ads CLI can be installed from the public GitHub repository after it is published.
 
+Requires Python 3.13 or newer.
+
 ## pipx
 
 ```bash
